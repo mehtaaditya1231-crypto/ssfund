@@ -620,8 +620,13 @@ section {
   border-top: 1px solid var(--ss-white-20);
 }
 
+/* Centre every child on the column's vertical centreline */
 .person {
   padding: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 
 .person:first-child {
@@ -637,16 +642,17 @@ section {
   color: var(--ss-copper);
 }
 
+/* Portrait box: centred within the column, contents also centred */
 .portrait {
   width: 100%;
   max-width: 380px;
   aspect-ratio: 1/1.14;
   position: relative;
-  margin-bottom: 1.75rem;
+  margin: 0 auto 1.75rem;
   background: transparent;
   display: flex;
   align-items: flex-end;
-  justify-content: flex-start;
+  justify-content: center;
 }
 
 .portrait img {
@@ -669,14 +675,19 @@ section {
   font: 400 clamp(2rem, 3.5vw, 3.7rem)/1 "Bodoni Moda", serif;
   margin: 0.4rem 0;
   color: var(--ss-ivory);
+  text-align: center;
 }
 
+/* Bio: centred text, still constrained to max-width */
 .person p {
   max-width: 520px;
   color: var(--ss-white-70);
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
 
-/* LinkedIn logo link — appears below founder bio, left-aligned */
+/* LinkedIn logo — centred beneath the bio */
 .founder-linkedin {
   display: inline-flex;
   align-items: center;
@@ -684,10 +695,9 @@ section {
   width: 44px;
   height: 44px;
   margin-top: 1rem;
-  /* No background, border, or button styling */
   background: transparent;
   border: none;
-  padding: 12px 12px 12px 0; /* left-flush tap target, padded right/top/bottom */
+  padding: 12px; /* symmetric: logo is visually centred in tap target */
   box-sizing: content-box;
   border-radius: 6px;
   outline: none;
@@ -1108,10 +1118,12 @@ main {
   }
   .person:first-child {
     padding-right: 0;
+    padding-left: 0;
     border-right: 0;
   }
   .person:last-child {
     padding-left: 0;
+    padding-right: 0;
     border-top: 1px solid var(--ss-white-20);
   }
   .contact-top {
