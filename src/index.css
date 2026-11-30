@@ -676,6 +676,44 @@ section {
   color: var(--ss-white-70);
 }
 
+/* LinkedIn logo link — appears below founder bio, left-aligned */
+.founder-linkedin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-top: 1rem;
+  /* No background, border, or button styling */
+  background: transparent;
+  border: none;
+  padding: 12px 12px 12px 0; /* left-flush tap target, padded right/top/bottom */
+  box-sizing: content-box;
+  border-radius: 6px;
+  outline: none;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.founder-linkedin:hover {
+  opacity: 0.8;
+}
+
+/* Visible keyboard focus ring (matches brand copper) */
+.founder-linkedin:focus-visible {
+  outline: 2px solid var(--ss-copper);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.founder-linkedin-img {
+  display: block;
+  height: 20px;
+  width: auto;
+  pointer-events: none;
+  border-radius: 4px;
+}
+
 main {
   position: relative;
   z-index: 2;

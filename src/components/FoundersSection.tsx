@@ -23,6 +23,15 @@ export default function FoundersSection() {
           <span className="eyebrow">Fund leadership</span>
           <h3>Jay Ostwal</h3>
           <p>Focused on identifying overlooked small- and mid-cap businesses where quality, opportunity and valuation come together.</p>
+          <a
+            href="https://www.linkedin.com/in/jay-ostwal-44b1551b9/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="founder-linkedin"
+            aria-label="View Jay Ostwal on LinkedIn"
+          >
+            <img src="/assets/linkedin-logo.png" alt="" role="presentation" className="founder-linkedin-img" />
+          </a>
         </article>
         <article className="person reveal">
           <div className="portrait">
@@ -33,6 +42,15 @@ export default function FoundersSection() {
           <p>
             Bringing a disciplined approach to research, risk and portfolio construction, with a shared belief in long-term value creation.
           </p>
+          <a
+            href="https://www.linkedin.com/in/hemant-ostwal-48982331/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="founder-linkedin"
+            aria-label="View Hemant Ostwal on LinkedIn"
+          >
+            <img src="/assets/linkedin-logo.png" alt="" role="presentation" className="founder-linkedin-img" />
+          </a>
         </article>
       </div>
     </section>
